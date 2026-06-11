@@ -1,0 +1,13 @@
+.layout{
+    display: flex;
+}
+
+.main-content {
+    flex: 1;
+    padding: 20px;
+    margin-left: 260px;
+}
+
+.page-content {
+    padding: 25px;
+}
